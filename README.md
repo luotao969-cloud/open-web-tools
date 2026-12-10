@@ -12,6 +12,8 @@ A curated set of lightweight, browser-local web utilities that run directly on t
 | Isometric Graph Paper Generator | https://isometricgraphpapergenerator.com/ | Scale-accurate 30-degree isometric grid paper generator for drafting and 3D sketching. |
 | Mermaid to PNG Converter | https://mermaidtopngconverter.com/ | Client-side Mermaid diagram editor and exporter to transparent or high-DPI PNG and SVG. |
 | Writing Practice Worksheet Generator | https://writingpracticeworksheetgenerator.com/ | Customizable handwriting tracing sheet generator with ruled guidelines and printable PDF export. |
+| WallQuote Studio — Wallpaper Installation Cost Calculator | https://wallpaperinstallationcostcalculator.com/ | Free browser-local wallpaper installation cost & roll calculator with strip cut-plan SVG, pattern repeat waste, pro vs DIY labor breakdowns, and printable PDF/CSV quotes. |
+| AisleSeat Studio — Wedding Seating Chart Generator | https://weddingseatingchartgenerator.com/ | Free browser-local wedding reception seating chart generator with round & banquet tables, Sweetheart/Head Table, live catering dietary tally, click-to-swap seats, and PNG/SVG/PDF/CSV export. |
 
 ## Design Principles
 
