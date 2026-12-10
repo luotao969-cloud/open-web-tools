@@ -1,2 +1,20 @@
-# open-web-tools
-Browser-local web utilities for charts, printable worksheets, calendars, and tournament brackets.
+# Open Web Tools Catalog
+
+A curated set of lightweight, browser-local web utilities that run directly on the client with no account required and print-ready PDF, SVG, or PNG export.
+
+| Tool | Live URL | Summary |
+| --- | --- | --- |
+| Printable 2028 Calendar | https://2028printablecalendar.com/ | Monthly and yearly 2028 printable calendar generator with PDF and SVG export. |
+| Chi-Square Table Calculator | https://chisquaretablecalculator.com/ | Client-side chi-square critical value table and p-value calculator for statistics workflows. |
+| Classroom Seating Chart Generator | https://classroomseatingchartgenerator.com/ | Drag-and-drop classroom seating layout planner with roster shuffling and printable export. |
+| Column Chart Maker | https://columnchartmaker.com/ | Interactive browser-local column chart builder with high-resolution PNG and SVG export. |
+| Double Elimination Bracket Maker | https://doubleeliminationbracketmaker.com/ | 4 to 32 team double-elimination tournament bracket generator with printable layouts. |
+| Isometric Graph Paper Generator | https://isometricgraphpapergenerator.com/ | Scale-accurate 30-degree isometric grid paper generator for drafting and 3D sketching. |
+| Mermaid to PNG Converter | https://mermaidtopngconverter.com/ | Client-side Mermaid diagram editor and exporter to transparent or high-DPI PNG and SVG. |
+| Writing Practice Worksheet Generator | https://writingpracticeworksheetgenerator.com/ | Customizable handwriting tracing sheet generator with ruled guidelines and printable PDF export. |
+
+## Design Principles
+
+- **Browser-local processing**: inputs and exports stay in the user's browser.
+- **No signup wall**: open the page, configure options, and print or download immediately.
+- **Standard formats**: crisp vector SVG, print-scaled PDF, and high-DPI PNG outputs.
