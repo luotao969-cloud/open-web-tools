@@ -14,6 +14,9 @@ A curated set of lightweight, browser-local web utilities that run directly on t
 | Writing Practice Worksheet Generator | https://writingpracticeworksheetgenerator.com/ | Customizable handwriting tracing sheet generator with ruled guidelines and printable PDF export. |
 | WallQuote Studio — Wallpaper Installation Cost Calculator | https://wallpaperinstallationcostcalculator.com/ | Free browser-local wallpaper installation cost & roll calculator with strip cut-plan SVG, pattern repeat waste, pro vs DIY labor breakdowns, and printable PDF/CSV quotes. |
 | AisleSeat Studio — Wedding Seating Chart Generator | https://weddingseatingchartgenerator.com/ | Free browser-local wedding reception seating chart generator with round & banquet tables, Sweetheart/Head Table, live catering dietary tally, click-to-swap seats, and PNG/SVG/PDF/CSV export. |
+| TankLoad Lab — Fish Tank Stocking Calculator | https://fishtankstockingcalculator.com/ | Free browser-local freshwater aquarium bioload & species compatibility calculator with swim-zone SVG diagram, filter/planted multipliers, and printable PDF/CSV plans. |
+| WattLoad Studio — Generator Wattage Calculator | https://generatorwattagecalculator.com/ | Free browser-local home & RV backup generator wattage calculator separating running watts from motor starting surges, transfer switch sizing, and 24-hour fuel reserves. |
+| PumpSize Lab — Heat Pump Size Calculator | https://heatpumpsizecalculator.com/ | Free browser-local Manual-J inspired heat pump BTU & HVAC tonnage calculator across US IECC Climate Zones 1–7 with cold-climate 5°F guidance and printable PDF/CSV specs. |
 
 ## Design Principles
 
