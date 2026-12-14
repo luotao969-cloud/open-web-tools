@@ -17,6 +17,9 @@ A curated set of lightweight, browser-local web utilities that run directly on t
 | TankLoad Lab — Fish Tank Stocking Calculator | https://fishtankstockingcalculator.com/ | Free browser-local freshwater aquarium bioload & species compatibility calculator with swim-zone SVG diagram, filter/planted multipliers, and printable PDF/CSV plans. |
 | WattLoad Studio — Generator Wattage Calculator | https://generatorwattagecalculator.com/ | Free browser-local home & RV backup generator wattage calculator separating running watts from motor starting surges, transfer switch sizing, and 24-hour fuel reserves. |
 | PumpSize Lab — Heat Pump Size Calculator | https://heatpumpsizecalculator.com/ | Free browser-local Manual-J inspired heat pump BTU & HVAC tonnage calculator across US IECC Climate Zones 1–7 with cold-climate 5°F guidance and printable PDF/CSV specs. |
+| TimeSheetCalc Pro | https://timesheetcalcpro.com/ | Free browser-local weekly, biweekly, lunch-break & 1.5x/2x overtime time sheet calculator with instant CSV & printable PDF payroll export. |
+| QRBuilder Pro | https://qrcodebuilderpro.com/ | Free permanent static QR code builder (URL, WiFi, vCard, Bulk 20-code print sheets) with lossless vector SVG & 4K PNG export, zero expiration. |
+| JSONIndent Pro | https://jsonindentpro.com/ | Free browser-local JSON formatter, validator, minifier, key sorter, JSONL/NDJSON parser, JSON Diff, and JSON-to-TypeScript interface generator. |
 
 ## Design Principles
 
