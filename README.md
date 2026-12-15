@@ -20,6 +20,16 @@ A curated set of lightweight, browser-local web utilities that run directly on t
 | TimeSheetCalc Pro | https://timesheetcalcpro.com/ | Free browser-local weekly, biweekly, lunch-break & 1.5x/2x overtime time sheet calculator with instant CSV & printable PDF payroll export. |
 | QRBuilder Pro | https://qrcodebuilderpro.com/ | Free permanent static QR code builder (URL, WiFi, vCard, Bulk 20-code print sheets) with lossless vector SVG & 4K PNG export, zero expiration. |
 | JSONIndent Pro | https://jsonindentpro.com/ | Free browser-local JSON formatter, validator, minifier, key sorter, JSONL/NDJSON parser, JSON Diff, and JSON-to-TypeScript interface generator. |
+| CheatSheetPad | https://cheatsheetpad.com/ | Free multi-column exam cheat sheet maker with Photo OCR, PDF/DOCX/YouTube import, optional DeepSeek AI condensing, and direct 300-DPI PDF, Overleaf .tex, Word .doc, and 4K PNG export. |
+
+### CheatSheetPad Subject Makers
+
+- [Calculus I/II/III Exam Cheat Sheet Maker](https://cheatsheetpad.com/calculus-cheat-sheet-maker/)
+- [Physics Mechanics & E&M Formula Sheet Maker](https://cheatsheetpad.com/physics-formula-sheet-maker/)
+- [General & Organic Chemistry Formula Sheet Maker](https://cheatsheetpad.com/chemistry-formula-sheet-maker/)
+- [Probability & Statistics Cheat Sheet Maker](https://cheatsheetpad.com/statistics-cheat-sheet-maker/)
+- [Python 3 & SQL Technical Interview Sheet Maker](https://cheatsheetpad.com/python-cheat-sheet-maker/)
+- [Cell Biology & Biochemistry Study Sheet Maker](https://cheatsheetpad.com/biology-study-sheet-maker/)
 
 ## Design Principles
 
